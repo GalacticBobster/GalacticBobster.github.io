@@ -7,17 +7,39 @@ redirect_from:
 ---
 
 
-I work at the intersection of Earth Science, Space Exploration and Technology for positive impact. My research examines several themes in Planetary Systems, Earth System Modeling and Sensing Technologies, with particular focus on how emerging technologies can help better decision making and advance our understanding of Earth and outer space.
+## About Me
+
+I am an atmospheric and planetary scientist working at the intersection of **Earth System Modeling, Remote Sensing, Scientific Machine Learning, and Space Exploration**. I am interested in combining observations, physics-based models, and emerging computational technologies to better understand and predict complex planetary environments.
+
+I am currently a **Postdoctoral Research Fellow at the University of Michigan**, where I work with the Atmospheric Dynamics Modeling Group on regional weather prediction and lake–atmosphere interactions in the Great Lakes. I contributed to technical development and evaluation of NOAA's **Unified Forecast System (UFS)** to investigate how dynamically evolving lake temperature, ice, and surface conditions influence weather prediction. My current work focused on evaluating the physical consistency of AI weather forecasting models.
+
+I received my **Ph.D. in Climate and Space Sciences and Engineering from the University of Michigan**, along with a Graduate Certificate in Entrepreneurship and Innovation. During my doctoral research, I worked as a scientific collaborator with NASA's **Juno mission**, using microwave observations to investigate Jupiter's deep atmosphere, atmospheric composition, and auroral environment.
+
+My research has also taken me to **NASA Jet Propulsion Laboratory** and **Los Alamos National Laboratory**, where I worked on projects involving microwave remote sensing, scientific computing, and high-performance computing. Before coming to Michigan, I studied Mechanical Engineering at **Sardar Vallabhbhai National Institute of Technology Surat (NIT Surat)**.
 
 
-# About Me
+### What I Work On
 
-I am a Postdoctoral Research Fellow at University of Michigan [Atmospheric Dynamics Modeling Group](https://admg.engin.umich.edu/). My current research focused on investigating lake-atmosphere interactions for operational weather forecasting in Great Lakes region. The [Laurentian Great Lakes](https://en.wikipedia.org/wiki/Great_Lakes), a critical transboundary water resource influences the hydrology and climate of regions in USA and Canada.
+My current interests span:
 
-I hold a Ph.D. in Climate and Space Sciences and Engineering from University of Michigan and a Graduate Certificate in Entrepreneurship and Innovation. I worked as a scientific collaborator with NASA Juno mission to investigate the deep atmosphere and aurora of Jupiter. Planetary atmospheres and their space environments provide a natural laboratory to investigate extreme environments. 
+- **Scientific AI and weather prediction** — evaluating AI weather models, atmospheric dynamics, data assimilation, and multimodal Earth observations
+- **Earth-system modeling** — regional weather prediction, coupled environmental models, and atmosphere–surface interactions
+- **Remote sensing and sensing systems** — extracting physical information from microwave, environmental, and geospatial observations
+- **Planetary atmospheres** — atmospheric composition, circulation, and space-environment interactions across the Solar System
+- **Scientific computing and data infrastructure** — HPC, cloud-native scientific datasets, and reproducible computational workflows
 
-During my graduate school, I received summer research fellowships to work at [Los Alamos National Laboratory](https://www.lanl.gov/) and [NASA Jet Propulsion Laboratory](https://www.jpl.nasa.gov/) on projects in high-performance computing and microwave remote sensing. Before coming to Michigan, I completed my undergraduate education in Mechanical Engineering at Sardar Vallabhbhai National Institute of Technology Surat.
+### Building  Beyond Research
 
-Beyond my academic research, I have actively contributed to entrepreneurial endeavors including community engagement and mentorship. As a Entrepreneurs Leadership Fellow I worked on development of non-electric neonatal incubator for low-resource communities. I serve as a Steering Committee Member of Venus Exploration Analysis Group (VEXAG). I contribute to Community Science projects on interdisciplinary subjects like sustainable fisheries, and urban heat resilience in association with [American Geophysical Union (AGU)](https://www.agu.org/) Thriving Earth Exchange.
+I am also interested in how science and technology translate into societal impact.
+
+I have contributed to community-science projects involving **sustainable fisheries, and urban heat resilience** through the American Geophysical Union's Thriving Earth Exchange. 
+
+As a Entrepreneurs Leadership Fellow (ELP), I worked on development of a non-electric neonatal incubator concept for low-resource environments with M-HEAL and UM Center for Entrepeneurship. 
+
+### Beyond the Lab
+
+Outside research, I enjoy writing, music, travel, and thinking about the connections between science, exploration, and society.
+
+You can explore my **[Projects](/projects/)**, **[Research](/research/)**, **[Publications](/publications/)**, and [GitHub](https://github.com/GalacticBobster).
 
 ------
