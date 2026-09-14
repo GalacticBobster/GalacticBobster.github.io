@@ -20,9 +20,16 @@ Doctoral Thesis
 Peer-Reviewed Publications/Pre-Prints
 ======
 
-Coffin et al., "The role of magnetic coupling in shaping ionospheric electron density profiles at Jupiter" (Submitted)
 
-Tripathi et al., "Baseline correction uncertainties in Venus radio occultation: Implications for temperature retrieval and the V0 layer" (Submitted)
+**Bhattacharya, Ananyo** et al., "Lake-atmosphere interactions in the Great Lakes region revealed by meteoric water isotopes during summer storms" (In Prep.)
+
+**Bhattacharya, Ananyo** et al., "Sensitivity of Lake–Atmosphere Interactions to Great Lakes Representation in the Unified Forecast System" (In Prep.)
+
+Coffin et al., "The role of magnetic coupling in shaping ionospheric electron density profiles at Jupiter" (Under Review)
+
+Tripathi et al., "Baseline correction uncertainties in Venus radio occultation: Implications for temperature retrieval and the V0 layer" (Under Review)
+
+**Ananyo Bhattacharya**, Christiane Jablonowski, Ufuk Turuncoglu, et al. Coupling the FVCOM-CICE Lake Model to NOAA’s Near-Operational RRFSv1 Forecast Model over the Great Lakes Region: Impact on Lake-Effect Snow. ESS Open Archive. 03 September 2026. [link](https://essopenarchive.org/doi/full/10.22541/essoar.15008259/v1)
 
 **Bhattacharya, Ananyo** "ARCO-Mars: A Unified Cloud-Optimized Archive of Mars Atmosphere Reanalysis", [eprint arXiv:2606.21701](https://arxiv.org/abs/2606.21701)
 
@@ -39,10 +46,6 @@ Sinclair, James A., Thomas K. Greathouse, Rohini S. Giles, Matthew Richter, Mais
 
 
 Ferreira, José P., Imane El Khantouti, **Ananyo Bhattacharya**, Maxim Mommerency, and Federico Rondoni. "The space-faring Africa: commercial space industry and its readiness for innovation-driven investment." New Space 11, no. 1 (2023): 32-43. [link](https://doi.org/10.1089/space.2021.0026)
-
-**Bhattacharya** et al., "Coupling RRFSv1 and FVCOM-CICE for Operational Weather Forecasting in the Great Lakes Region" (In Prep.)
-
-**Bhattacharya** et al., "Lake-Atmosphere Interactions in the Great Lakes Region: Assessment of Unified Forecast System for Lake-Effect Storms" (In Prep.)
 
 Chadwick, Arthur E., Adrienne N. Rudolph, **Ananyo Bhattacharya**, Ana Sofia Alonso, Nitya Jagadam et al., “A Temporarily-Captured Orbiter Rendezvous Explorer and Remote Sensing Mission” (In Prep.)
 
