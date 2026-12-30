@@ -1,43 +1,50 @@
 ---
 permalink: /
+title: "Ananyo (Bob) Bhattacharya"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
+<style>
+.journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 1.25rem;margin:1rem 0 2rem;padding:0;list-style:none}
+.journey li{margin:0;padding:0;font-size:.8em;line-height:1.45}
+.journey img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;display:block;margin-bottom:.6rem;background:#e4e9ee}
+.journey b{display:block;font-size:1.15em;line-height:1.3}
+.journey span{display:block;opacity:.75;font-style:italic}
+@media(max-width:600px){.journey{grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.journey{grid-template-columns:1fr}}
+</style>
 
-I am an atmospheric and planetary scientist working at the intersection of **Earth System Modeling, Remote Sensing, Scientific Machine Learning, and Space Exploration**. I am interested in combining observations, physics-based models, and emerging computational technologies to better understand and predict complex planetary environments.
+I'm an atmospheric and planetary scientist. I combine observations, physics-based models and AI to understand and predict weather, on Earth and on other planets.
 
-I am currently a **Postdoctoral Research Fellow at the University of Michigan**, where I work with the [Atmospheric Dynamics Modeling Group](https://admg.engin.umich.edu/) on regional weather prediction and lake–atmosphere interactions in the Great Lakes. I contributed to technical development and evaluation of NOAA's **Unified Forecast System (UFS)** to investigate how dynamically evolving lake temperature, ice, and surface conditions influence weather prediction. My current work focused on evaluating the physical consistency of AI weather forecasting models.
+I'm a **Postdoctoral Research Fellow at the University of Michigan** in the [Atmospheric Dynamics Modeling Group](https://admg.engin.umich.edu/). I work on Great Lakes weather prediction with NOAA's Unified Forecast System, and test whether AI weather models get the physics right.
 
-I received my **Ph.D. in Climate and Space Sciences and Engineering from the University of Michigan**, along with a Graduate Certificate in Entrepreneurship and Innovation. During my doctoral research, I worked as a scientific collaborator with NASA's [Juno mission](https://science.nasa.gov/mission/juno/), using microwave observations to investigate Jupiter's deep atmosphere, atmospheric composition, and auroral environment.
+[Projects](/projects/){: .btn} [Publications](/portfolio/){: .btn} [Research](/research/){: .btn}
 
-My research has also taken me to **NASA Jet Propulsion Laboratory** and **Los Alamos National Laboratory**, where I worked on projects involving microwave remote sensing, scientific computing, and high-performance computing. Before coming to Michigan, I studied Mechanical Engineering at **Sardar Vallabhbhai National Institute of Technology Surat (NIT Surat)**.
+## My Journey
 
+<ol class="journey">
+<li><img src="/images/venus_soir.png" alt="Illustration of a spacecraft observing Venus"><b>Undergrad in Surat</b><span>2017, NIT Surat</span>Studied mechanical engineering, and began working on Venus.</li>
+<li><img src="/images/mwr_aurora.png" alt="Illustration of Jupiter's aurora"><b>NASA's Juno mission</b><span>2021, University of Michigan</span>Started graduate school, exploring Jupiter with <a href="https://science.nasa.gov/mission/juno/">Juno</a>.</li>
+<li><img src="/images/jpl.jpeg" alt="Bob in a mission control room at NASA JPL" style="object-position:50% 14%" loading="lazy"><b>Summer at JPL</b><span>2023, Pasadena</span>Worked at NASA's Jet Propulsion Laboratory.</li>
+<li><img src="/images/cop28.jpeg" alt="Bob in front of the flags at COP28" style="object-position:50% 42%" loading="lazy"><b>COP28</b><span>2023, Dubai</span>Represented the University of Michigan at the UN climate conference.</li>
+<li><img src="/images/alkali_ions.png" alt="Illustration of ions deep in Jupiter's atmosphere" loading="lazy"><b>Ph.D. thesis</b><span>2025, University of Michigan</span>Jupiter's deep rock clouds, chemistry and aurora. <a href="https://dx.doi.org/10.7302/25516">Read it</a></li>
+<li><img src="/images/eval_deep.png" alt="Illustration of a growing weather wave" loading="lazy"><b>Back to Earth</b><span>Now, University of Michigan</span>Forecasting lake-effect snow, and testing AI weather models.</li>
+</ol>
 
-### What I Work On
+Along the way I also worked at **Los Alamos National Laboratory**.
 
-My current interests span:
+## What I Work On
 
-- **Scientific AI and weather prediction** — evaluating AI weather models, atmospheric dynamics, data assimilation, and multimodal Earth observations
-- **Earth-system modeling** — regional weather prediction, coupled environmental models, and atmosphere–surface interactions
-- **Remote sensing and sensing systems** — extracting physical information from microwave, environmental, and geospatial observations
-- **Planetary atmospheres** — atmospheric composition, circulation, and space-environment interactions across the Solar System
-- **Scientific computing and data infrastructure** — HPC, cloud-native scientific datasets, and reproducible computational workflows
+- **[Weather and AI](/projects/#research-projects):** regional forecasts, lake-atmosphere interactions, and AI weather models
+- **[Planetary atmospheres](/projects/#research-projects):** Jupiter, Mars, Venus and the Moon
+- **[Mission concepts](/projects/#collaborations):** small spacecraft for asteroids and Mars
+- **Open data and computing:** cloud-ready datasets and high-performance computing
 
-### Building  Beyond Research
+## Beyond Research
 
-I am also interested in how science and technology translate into societal impact.
+I care about how science helps people. Through AGU's [Thriving Earth Exchange](https://thrivingearthexchange.org/), I've worked with communities on [sustainable fisheries and urban heat](/projects/#impact-projects). As an [Entrepreneurial Leadership Program](https://cfe.umich.edu/launch/entrepreneurial-leadership-program/) fellow, I helped develop a neonatal incubator that needs no electricity.
 
-I have contributed to community-science projects involving **sustainable fisheries, and urban heat resilience** through the American Geophysical Union's [Thriving Earth Exchange](https://thrivingearthexchange.org/). 
-
-As a [Entrepreneurs Leadership Fellow (ELP)](https://cfe.umich.edu/launch/entrepreneurial-leadership-program/), I worked on development of a non-electric neonatal incubator concept for low-resource environments with M-HEAL and UM Center for Entrepeneurship. 
-
-### Beyond the Lab
-
-Outside research, I enjoy writing, music, travel, and thinking about the connections between science, exploration, and society.
-
-You can explore my **[Projects](/projects/)**, **[Research](/research/)**, **[Publications](/publications/)**, and [GitHub](https://github.com/GalacticBobster).
-
-------
+Outside work, I enjoy [writing](/writing/), music and travel.
