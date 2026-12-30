@@ -20,18 +20,7 @@ Doctoral Thesis
 Peer-Reviewed Publications/Pre-Prints
 ======
 
-
-**Bhattacharya, Ananyo** et al., "Lake-atmosphere interactions in the Great Lakes region revealed by meteoric water isotopes during summer storms" (In Prep.)
-
-**Bhattacharya, Ananyo** et al., "Sensitivity of Lake–Atmosphere Interactions to Great Lakes Representation in the Unified Forecast System" (In Prep.)
-
-Coffin et al., "The role of magnetic coupling in shaping ionospheric electron density profiles at Jupiter" (Under Review)
-
-Tripathi et al., "Baseline correction uncertainties in Venus radio occultation: Implications for temperature retrieval and the V0 layer" (Under Review)
-
-**Ananyo Bhattacharya**, Christiane Jablonowski, Ufuk Turuncoglu, et al. Coupling the FVCOM-CICE Lake Model to NOAA’s Near-Operational RRFSv1 Forecast Model over the Great Lakes Region: Impact on Lake-Effect Snow. ESS Open Archive. 03 September 2026. [link](https://essopenarchive.org/doi/full/10.22541/essoar.15008259/v1)
-
-**Bhattacharya, Ananyo** "ARCO-Mars: A Unified Cloud-Optimized Archive of Mars Atmosphere Reanalysis", [eprint arXiv:2606.21701](https://arxiv.org/abs/2606.21701)
+**Bhattacharya, Ananyo**. "ARCO‐Mars: A unified cloud‐optimized archive of Mars atmosphere reanalyses." Earth and Space Science 13, no. 12 (2026): e2026EA005388. [link](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EA005388)
 
 **Bhattacharya, Ananyo**, J. Hunter Waite, Steven M. Levin, Fabiano A. Oyafuso, Paul G. Steffes, Yue Lu, G. Randall Gladstone et al. "Jupiter's Auroral ionosphere: Juno Microwave Radiometer observations of energetic electron precipitation events." Journal of Geophysical Research: Space Physics 130, no. 2 (2025): e2024JA033431 [link](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JA033431)
 
@@ -44,8 +33,32 @@ Sinclair, James A., Thomas K. Greathouse, Rohini S. Giles, Matthew Richter, Mais
 
 **Bhattacharya, Ananyo**, Cheng Li, Sushil K. Atreya, Paul G. Steffes, Steven M. Levin, Scott J. Bolton, Tristan Guillot et al. "Highly depleted alkali metals in Jupiter’s deep atmosphere." The Astrophysical Journal Letters 952, no. 2 (2023): L27. [link](https://iopscience.iop.org/article/10.3847/2041-8213/ace115)
 
-
 Ferreira, José P., Imane El Khantouti, **Ananyo Bhattacharya**, Maxim Mommerency, and Federico Rondoni. "The space-faring Africa: commercial space industry and its readiness for innovation-driven investment." New Space 11, no. 1 (2023): 32-43. [link](https://doi.org/10.1089/space.2021.0026)
+
+
+Pre-Prints/Under Review
+======
+
+**Bhattacharya, Ananyo**, Swastik Bhattacharya, and Christiane Jablonowski. "Post-Training Quantization of Autoregressive Weather Models." arXiv preprint arXiv:2610.02511 (2026) [link](https://arxiv.org/abs/2610.02511)
+
+Coffin et al., "The role of magnetic coupling in shaping ionospheric electron density profiles at Jupiter" 
+
+**Ananyo Bhattacharya**, Christiane Jablonowski, Ufuk Turuncoglu, et al. Coupling the FVCOM-CICE Lake Model to NOAA’s Near-Operational RRFSv1 Forecast Model over the Great Lakes Region: Impact on Lake-Effect Snow. ESS Open Archive. 03 September 2026. [link](https://essopenarchive.org/doi/full/10.22541/essoar.15008259/v1)
+
+**Ananyo Bhattacharya**, Christiane Jablonowski, Ufuk Turuncoglu, et al. Sensitivity of Lake–Atmosphere Interactions to Great Lakes Representation in the Unified Forecast System. ESS Open Archive. 21 December 2026. [link](https://doi.org/10.22541/essoar.15014644/v1)
+
+**Bhattacharya, Ananyo** et al., "Lake-atmosphere interactions in the Great Lakes region revealed by meteoric water isotopes during summer storms"
+
+
+
+In Prep.
+======
+
+**Ananyo Bhattacharya** and Christiane Jablonowski "A Hierarchical Dry and Moist Atmospheric Dynamics Testbed for Deep Learning Emulators"
+
+Anderson et al., "When Does a Lake Need to Be a Lake? Rethinking Inland Water Representation in Numerical Weather Prediction"
+
+Tripathi et al., "Baseline correction uncertainties in Venus radio occultation: Implications for temperature retrieval and the V0 layer" 
 
 Chadwick, Arthur E., Adrienne N. Rudolph, **Ananyo Bhattacharya**, Ana Sofia Alonso, Nitya Jagadam et al., “A Temporarily-Captured Orbiter Rendezvous Explorer and Remote Sensing Mission” (In Prep.)
 
