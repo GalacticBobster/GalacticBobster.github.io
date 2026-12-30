@@ -53,7 +53,7 @@ Using water isotopes to understand lake-atmosphere interactions during summer st
 <div class="two-col" markdown="1">
 
 <div class="card" markdown="1">
-<img src="/images/ptq_planet.png" alt="A planet with smooth and simplified weather">
+<a href="/images/dlwp_t2m_maps.png"><img class="chart" src="/images/dlwp_t2m_maps.png" alt="Maps of 60-hour surface temperature forecasts from the DLWP model at different precisions, beside ERA5"></a>
 <h4>Quantization of AI weather models</h4>
 <p class="with">With Swastik Bhattacharya, UT Dallas, and Christiane Jablonowski</p>
 
