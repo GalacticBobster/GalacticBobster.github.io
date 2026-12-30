@@ -15,9 +15,8 @@ redirect_from:
 .two-col .card img{background:#e4e9ee;color:#5b6770;font-size:.8em;text-align:center;width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:4px;display:block;margin-bottom:.7rem}
 .two-col .card h4{margin:0 0 .35rem;font-size:1.1em;line-height:1.25}
 .two-col .card p{margin:0;font-size:.85em;line-height:1.5}
-.two-col .wide{grid-column:1/-1}
-.two-col .wide img{aspect-ratio:2/1}
 .two-col .card p.with{font-style:italic;opacity:.75;margin-bottom:.3rem}
+.two-col .card img.chart{object-fit:contain;background:#fff;border:1px solid #e4e9ee}
 @media(max-width:600px){.two-col{grid-template-columns:1fr}}
 </style>
 
@@ -30,28 +29,20 @@ redirect_from:
 
 <div class="two-col" markdown="1">
 
-<div class="card wide" markdown="1">
+<div class="card" markdown="1">
 <img src="/images/cloud3d_2024113018_f001-f060.gif" alt="Animation of simulated clouds over the Great Lakes">
-<h4>Coupling the Great Lakes to operational forecasts</h4>
+<h4>Improving lake-effect snow forecasts</h4>
 <p class="with">With Christiane Jablonowski, Ufuk Turuncoglu and colleagues</p>
 
-Coupling the FVCOM-CICE lake model to NOAA's Unified Forecast System to better represent the lakes in short-range forecasts. [Preprint](https://essopenarchive.org/doi/full/10.22541/essoar.15008259/v1)
+Coupling the FVCOM-CICE lake model with NOAA's Unified Forecast System (UFS) to improve lake-effect snowfall forecasts. [Coupling preprint](https://essopenarchive.org/doi/full/10.22541/essoar.15008259/v1), [sensitivity preprint](https://doi.org/10.22541/essoar.15014644/v1)
 
 </div>
 
 <div class="card" markdown="1">
-<img src="/images/lake_representation.png" alt="One lake drawn frozen, at one temperature, and in detail">
-<h4>How forecasts see the lakes</h4>
+<img src="/images/isotopes.png" alt="Water vapor rising from a lake and raining out of a summer storm">
+<h4>Understanding summer storms with water isotopes</h4>
 
-Testing how sensitive lake-atmosphere interactions are to the way the Great Lakes are represented in NOAA's forecast system. Paper in preparation.
-
-</div>
-
-<div class="card" markdown="1">
-<img src="/images/lake_isotopes.png" alt="Water vapor rising from a lake and raining out of a summer storm">
-<h4>Tracing summer storms</h4>
-
-Using water isotopes to follow lake-atmosphere interactions during summer storms. Paper in preparation.
+Using water isotopes to understand lake-atmosphere interactions during summer storms in the Great Lakes region.
 
 </div>
 
@@ -94,11 +85,11 @@ Microwave evidence of high-energy electrons raining into Jupiter's polar atmosph
 </div>
 
 <div class="card" markdown="1">
-<img src="/images/alkali_metals.png" alt="Sodium and potassium at Jupiter compared with the Sun">
+<img class="chart" src="/images/protostar.png" alt="Chart of elemental abundances in Jupiter's atmosphere, with sodium and potassium far below the rest">
 <h4>Jupiter's deep atmosphere</h4>
 <p class="with">With the Juno team</p>
 
-Juno microwave data revealed highly depleted alkali metals, a clue to how Jupiter formed. [Paper](https://iopscience.iop.org/article/10.3847/2041-8213/ace115), [abundance chart](/images/protostar.png)
+Juno microwave data revealed highly depleted alkali metals, a clue to how Jupiter formed. [Paper](https://iopscience.iop.org/article/10.3847/2041-8213/ace115)
 
 </div>
 
@@ -112,7 +103,7 @@ Juno microwave data revealed highly depleted alkali metals, a clue to how Jupite
 <img src="/images/arco.png" alt="Stacked grids of Mars data">
 <h4>ARCO-Mars</h4>
 
-Three Mars reanalysis datasets (EMARS, OpenMARS and MACDA) in one cloud-optimized archive. [Preprint](https://arxiv.org/abs/2606.21701), [Hugging Face](https://huggingface.co/ananyo01), [Earthmover](https://app.earthmover.io/marketplace/providers/arco-planetary)
+Three Mars reanalysis datasets (EMARS, OpenMARS and MACDA) in one cloud-optimized archive. [Paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EA005388), [Hugging Face](https://huggingface.co/ananyo01), [Earthmover](https://app.earthmover.io/marketplace/providers/arco-planetary)
 
 </div>
 
@@ -153,7 +144,7 @@ Observations indicate that carbon dioxide reaches saturation below the homopause
 <div class="two-col" markdown="1">
 
 <div class="card" markdown="1">
-<img src="/images/trex_asteroid.png" alt="A small spacecraft studying an asteroid that is briefly orbiting Earth">
+<img src="/images/trex.png" alt="A small spacecraft studying an asteroid that is briefly orbiting Earth">
 <h4>TREx</h4>
 <p class="with">Led by Arthur Chadwick, Cornell, and Adrienne Rudolph, Maryland</p>
 
@@ -204,7 +195,7 @@ Infrared spectra that better pin down how methane varies with height at mid-to-h
 <div class="two-col" markdown="1">
 
 <div class="card" markdown="1">
-<img src="/images/calcasieu_river.png" alt="A fishing boat towing an underwater microphone">
+<img src="/images/underwater.png" alt="A fishing boat towing an underwater microphone">
 <h4>Sound of the Calcasieu River</h4>
 <p class="with">With the Habitat Recovery Project and AGU Thriving Earth Exchange</p>
 
